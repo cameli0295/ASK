@@ -1,0 +1,6 @@
+user_id,subscription_type,start_date,country
+1,monthly,2022-11-01,France
+2,annual,2022-12-15,Germany
+3,freemium,2023-01-02,Spain
+4,monthly,2023-01-10,Italy
+5,annual,2023-02-01,France

@@ -1,0 +1,7 @@
+[
+  {"user_id": 1, "content_id": 101, "device": "web", "timestamp": "2023-01-01T10:00:00Z", "duration_seconds": 1200},
+  {"user_id": 2, "content_id": 102, "device": "mobile", "timestamp": "2023-01-01T10:05:00Z", "duration_seconds": 1800},
+  {"user_id": 1, "content_id": 103, "device": "tv", "timestamp": "2023-01-01T11:00:00Z", "duration_seconds": 3600},
+  {"user_id": 3, "content_id": 101, "device": "web", "timestamp": "2023-01-02T14:00:00Z", "duration_seconds": 900},
+  {"user_id": 2, "content_id": 104, "device": "mobile", "timestamp": "2023-01-02T15:00:00Z", "duration_seconds": 2400}
+]
